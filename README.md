@@ -6,8 +6,13 @@ A static Penang travel homepage based on the local visual mockup. New secondary 
 
 - `index.html` is the only page. Its navigation links to sections of the homepage.
 - `assets/site.css` and `assets/site.js` provide styling and navigation behavior.
-- The George Town street and Penang food spread are AI-generated artistic depictions. The colonial church SVG is the sketch illustration in the About section. Photo attribution for externally hosted images is in the homepage footer.
+- The George Town street and Penang food spread are AI-generated artistic depictions. The colonial church SVG is the sketch illustration in the About section. Externally hosted image credits are listed below.
 - The Plan Your Trip link opens a draft email. Verify `hello@feesa-penang.com` before publishing.
+
+## Image credits
+
+- Penang Hill funicular: [HundenvonPenang](https://commons.wikimedia.org/wiki/File:Penang_Hill_funicular_railway.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Kapitan Keling Mosque: [Mohammed Al-Naser](https://commons.wikimedia.org/wiki/File:Kapitan_Keling_Mosque.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 
 ## Preview
 
