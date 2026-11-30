@@ -1,89 +1,31 @@
-# FEESA Penang Tours & Travel (Pulau Pinang, Malaysia)
+# Penang Aesthetic Trail by FEESA
 
-An authentic, culturally themed single-page tourism agency landing page for the state of **Penang, Malaysia** (*The Pearl of the Orient*), built to deploy seamlessly on **GitHub Pages**.
+A static, multi-page Penang travel site based on the local visual mockup. It uses shared CSS and JavaScript in `assets/` and can be hosted from the repository root on GitHub Pages.
 
----
+## Pages
 
-## 🏛️ Sections Included
+- `index.html`: mockup-inspired home with a hero, building sketch, six clickable exploration cards, featured itinerary banner and Muslim-friendly travel section.
+- `explore.html`: overview of the six experiences.
+- `food.html`, `culture.html`, `entertainment.html`, `places.html`, `heritage.html`, `mosques.html`: one page for each exploration card. The navbar's Explore Penang menu links to these same files.
+- `about.html`, `itinerary.html`, `packages.html`, `essentials.html`, `accommodation.html`, `contact.html`: the main navigation destinations.
+- `credits.html`: sources and licenses for the additional Penang photographs.
 
-1. **Homepage (Hero Showcase)**:
-   - Introduction to Penang (*UNESCO World Heritage George Town, Penang Hill Biosphere, and the Straits of Malacca*).
-   - High-impact visual photography showcase featuring Armenian Street murals, Kek Lok Si Temple, Penang Hill funicular railway, and Batu Ferringhi beaches.
-   - Smooth navigation buttons linking directly to attractions, itineraries, and booking.
+The package prices and inclusions come from `site-additional-info.docx`. Four local attraction photos in `assets/` were extracted from that document. `assets/george-town-hero.png` and `assets/penang-food-spread.png` are AI-generated artistic depictions used for the mockup-inspired design, not documentary photographs. `assets/Colonial Church Under Palm-Lined Skies.png` is the sketch style illustration in the About Our Journey section. Additional food, Penang Hill and mosque photographs are loaded remotely and credited in `credits.html`. The itinerary is a suggested flow that FEESA must confirm.
 
-2. **About Us**:
-   - Agency history, mission, and licensing with the Ministry of Tourism, Arts & Culture (MOTAC) and Penang Global Tourism.
-   - Core services: Heritage Trishaw & Walking Trails, Hawker & Michelin Street Food Safaris, Heritage Hotel & Homestay Bookings, and Island Chauffeur Fleet.
+The contact form opens a prepared message in the visitor's email app. It does not send or store enquiries on the site. Verify `hello@feesa-penang.com` before publishing. The Starter and Signature package briefs do not specify whether their starting prices are per person.
 
-3. **Local Attractions & Activities**:
-   - Filterable catalog of Penang’s crown jewels (*UNESCO Heritage & Art, Penang Hill & Nature, Temples & Faith, Beaches & Coastal, Hawker Trails*).
-   - Detailed coverage of Armenian Street & Chew Clan Jetty, Kek Lok Si Temple, Penang Hill Funicular & The Habitat Biosphere, Pinang Peranakan & Cheong Fatt Tze Blue Mansion, Batu Ferringhi Beach, and Gurney Drive / Chulia Street food trails.
+## Preview
 
-4. **Accommodation & Transport**:
-   - **Stays**:
-     - Restored UNESCO Heritage Mansion (*Cheong Fatt Tze - The Blue Mansion*).
-     - Countryside durian orchard & village homestay in *Balik Pulau*.
-     - 5-star beachfront resort (*Shangri-La Rasa Sayang Resort & Spa*).
-   - **Transport Options**:
-     - Traditional George Town Trishaw (Beca) tours.
-     - 10–14 seater air-conditioned tourist vans / executive MPVs (Toyota Hiace / Hyundai Starex).
-     - Penang National Park chartered speedboats to Monkey Beach.
-     - Heritage bicycles and scooter rentals.
+Open `index.html` in a browser, or serve the directory:
 
-5. **Itinerary Ideas**:
-   - **3D2N "Best of the Pearl" Express**: Trishaw mural tour, Chendul & Gurney hawker safari, Penang Hill funicular & The Habitat, Kek Lok Si temple, and Pinang Peranakan Mansion.
-   - **5D4N Ultimate Heritage, Countryside & Coastal Odyssey**: Deep immersion including Eastern & Oriental high tea, Balik Pulau durian orchard cycling, turtle conservation beach hike, and night market walks.
-
-6. **Organization Chart**:
-   - Clear visual hierarchy reflecting the agency's team:
-     - **Founder & Managing Director**: Hafizah Noor (Feesa) — Master in Cultural Heritage Conservation.
-     - **Head of Operations & Logistics**: Mohd Fikri Shah — Fleet coordinator & safety lead.
-     - **Cultural Heritage Curator**: Tan Wei Ling — Baba Nyonya historian & trishaw guild liaison.
-     - **Chief Eco-Naturalist**: K. Selvam — Penang Hill Biosphere & marine guide.
-   - Department divisions: Heritage Trishaw Guild (24 veteran riders), Multilingual Guiding Corps, and Island Chauffeur Fleet.
-
-7. **Contact Us & Headquarters**:
-   - Interactive travel inquiry form with instant confirmation feedback.
-   - Physical address on historic Beach Street (*Lebuh Pantai*), George Town.
-   - Phone line, 24/7 WhatsApp emergency hotline, and official email.
-   - Clickable social channels (Instagram, Facebook, TikTok, YouTube).
-
----
-
-## 🎨 Cultural Design & Themes
-
-- **Colors**: Cheong Fatt Tze Indigo Blue (`#0f2942`), Straits Peranakan Turquoise (`#0f766e`), Shophouse Ochre Gold (`#d97706`), Colonial Terracotta Red (`#991b1b`), and Peranakan Cream (`#fdfbf7`).
-- **Patterns**: Peranakan shophouse ceramic tile accents and Straits Chinese motifs.
-- **Typography**: Google Fonts (*Playfair Display*, *Plus Jakarta Sans*).
-- **Zero Build Configuration**: Built purely with HTML5, Tailwind CSS via CDN, and Vanilla JS.
-
----
-
-## 🚀 How to Deploy on GitHub Pages
-
-1. **Commit & Push to GitHub**:
-   ```bash
-   git add .
-   git commit -m "Update FEESA website specifically for Penang, Malaysia"
-   git push origin main
-   ```
-
-2. **Enable GitHub Pages**:
-   - Go to your repository on GitHub.
-   - Go to **Settings** → **Pages** (in the sidebar).
-   - Under **Build and deployment** → **Branch**, pick `main` and folder `/ (root)`.
-   - Click **Save**. Your site will be online in 1–2 minutes!
-
----
-
-## 💻 Local Preview
-
-Simply double-click `index.html` to open it in your browser, or start a local server:
-
-```bash
-# Python
+```sh
 python -m http.server 8000
-
-# or Node.js npx
-npx serve .
 ```
+
+Then visit `http://localhost:8000`.
+
+## Deploy
+
+In GitHub repository Settings → Pages, select the `main` branch and `/ (root)` folder. No build step is needed.
+
+The source document and local mockup are ignored by Git. Keep the extracted site assets tracked.
