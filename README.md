@@ -1,18 +1,13 @@
 # Penang Aesthetic Trail by FEESA
 
-A static, multi-page Penang travel site based on the local visual mockup. It uses shared CSS and JavaScript in `assets/` and can be hosted from the repository root on GitHub Pages.
+A static Penang travel homepage based on the local visual mockup. New secondary pages will be built separately. The homepage uses shared CSS and JavaScript in `assets/` and can be hosted from the repository root on GitHub Pages.
 
-## Pages
+## Current site
 
-- `index.html`: mockup-inspired home with a hero, building sketch, six clickable exploration cards, featured itinerary banner and Muslim-friendly travel section.
-- `explore.html`: overview of the six experiences.
-- `food.html`, `culture.html`, `entertainment.html`, `places.html`, `heritage.html`, `mosques.html`: one page for each exploration card. The navbar's Explore Penang menu links to these same files.
-- `about.html`, `itinerary.html`, `packages.html`, `essentials.html`, `accommodation.html`, `contact.html`: the main navigation destinations.
-- `credits.html`: sources and licenses for the additional Penang photographs.
-
-The package prices and inclusions come from `site-additional-info.docx`. Four local attraction photos in `assets/` were extracted from that document. `assets/george-town-hero.png` and `assets/penang-food-spread.png` are AI-generated artistic depictions used for the mockup-inspired design, not documentary photographs. `assets/Colonial Church Under Palm-Lined Skies.png` is the sketch style illustration in the About Our Journey section. Additional food, Penang Hill and mosque photographs are loaded remotely and credited in `credits.html`. The itinerary is a suggested flow that FEESA must confirm.
-
-The contact form opens a prepared message in the visitor's email app. It does not send or store enquiries on the site. Verify `hello@feesa-penang.com` before publishing. The Starter and Signature package briefs do not specify whether their starting prices are per person.
+- `index.html` is the only page. Its navigation links to sections of the homepage.
+- `assets/site.css` and `assets/site.js` provide styling and navigation behavior.
+- The George Town street and Penang food spread are AI-generated artistic depictions. The colonial church SVG is the sketch illustration in the About section. Photo attribution for externally hosted images is in the homepage footer.
+- The Plan Your Trip link opens a draft email. Verify `hello@feesa-penang.com` before publishing.
 
 ## Preview
 

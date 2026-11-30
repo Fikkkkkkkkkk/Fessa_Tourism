@@ -325,7 +325,7 @@ h1,h2,h3 { letter-spacing: -.035em; }
 .home-about { padding: 60px 0 45px; background: radial-gradient(circle at 40% 50%,#fffaf2,#f6ead8); }
 .home-about-art { min-height: 260px; }
 .home-about-art img { max-height: 325px; }
-.home-about-art img { mix-blend-mode: multiply; object-position: center; }
+.home-about-art img { object-position: center; }
 .home-explore { padding: 56px 0 35px; background: #f8f1e5; }
 .home-explore .section-head { margin-bottom: 26px; }
 .home-explore .section-head h2 { font-size: clamp(2.15rem,3.3vw,3.25rem); }
@@ -405,4 +405,79 @@ h1,h2,h3 { letter-spacing: -.035em; }
   .experience-strip { align-items: start; flex-direction: column; }
   .stay-card img { height: 230px; min-height: 0; }
   .contact-page .contact-copy,.contact-page .form-card { padding: 23px; }
+}
+
+/* Single-page navigation while secondary pages are rebuilt. */
+.home-page [id="home-about-title"], .home-page [id="home-explore-title"], .home-page [id="home-muslim-title"], #featured-itinerary { scroll-margin-top: 90px; }
+.home-tiles .tile { cursor: default; }
+.home-itinerary:hover img { transform: none; }
+.home-credits { max-width: 450px; text-align: right; }
+.home-credits summary { cursor: pointer; }
+.home-credits p { margin: 9px 0 0; line-height: 1.5; }
+
+/* Featured itinerary: photograph under a slanted green panel. */
+.home-itinerary { position: relative; display: block; height: 190px; min-height: 0; margin-top: 22px; border-radius: 14px; background: var(--green); isolation: isolate; }
+.home-itinerary::before { content: ""; position: absolute; inset: 0 auto 0 0; z-index: 1; width: 70%; background: url("ornaments/itinerary-curved-edge.svg") center / 100% 100% no-repeat; pointer-events: none; }
+.home-itinerary-copy { position: relative; z-index: 3; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; width: 58%; height: 100%; padding: 22px 34px; }
+.home-itinerary-copy h3 { max-width: none; margin: 0 0 5px; font-size: clamp(1.7rem, 2.5vw, 2.6rem); line-height: 1.05; }
+.home-itinerary-copy p { margin: 0 0 12px; font-size: .9rem; }
+.home-itinerary-copy .itinerary-button { min-height: 34px; padding: 6px 16px; border: 1.5px solid #fff; background: transparent; color: #fff; pointer-events: auto; font-size: .8rem; white-space: nowrap; }
+.home-itinerary-copy .itinerary-button:hover { background: #ffffff1c; color: #fff; box-shadow: none; }
+.home-itinerary img { position: absolute; top: 0; right: 0; z-index: 0; width: 44%; height: 100%; min-height: 0; max-height: none; object-fit: cover; object-position: center 68%; }
+@media (max-width: 700px) {
+  .home-itinerary { height: 165px; }
+  .home-itinerary::before { width: 74%; }
+  .home-itinerary-copy { width: 66%; padding: 14px 20px; }
+  .home-itinerary-copy h3 { font-size: clamp(1.25rem, 4vw, 1.7rem); }
+  .home-itinerary-copy p { margin-bottom: 9px; font-size: .78rem; }
+  .home-itinerary-copy .itinerary-button { min-height: 30px; padding: 5px 12px; font-size: .74rem; }
+  .home-itinerary img { width: 52%; object-position: center 42%; }
+}
+@media (max-width: 400px) {
+  .home-itinerary-copy { width: 69%; padding-inline: 14px; }
+}
+
+/* A smooth mosque-arch edge for the Muslim-friendly photograph. */
+.home-muslim-visual { position: relative; height: 195px; isolation: isolate; }
+.home-muslim-visual::before { content: ""; position: absolute; inset: 7px -15px 7px 9px; z-index: 0; background: #dfe8d9; border-radius: 16px; -webkit-mask: url("ornaments/mosque-edge-mask.svg") center / 100% 100% no-repeat; mask: url("ornaments/mosque-edge-mask.svg") center / 100% 100% no-repeat; pointer-events: none; }
+.home-muslim-visual .home-muslim-photo { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; border-radius: 16px; -webkit-mask: url("ornaments/mosque-edge-mask.svg") center / 100% 100% no-repeat; mask: url("ornaments/mosque-edge-mask.svg") center / 100% 100% no-repeat; }
+@media (max-width: 600px) {
+  .home-muslim-visual { height: 220px; }
+  .home-muslim-visual::before { right: -12px; }
+}
+@media (max-width: 600px) {
+  .home-credits { max-width: none; text-align: left; }
+}
+
+/* Compact heritage footer. */
+.home-footer { position: relative; overflow: hidden; padding: 0; background: var(--green-dark); }
+.home-footer-grid { position: relative; z-index: 2; grid-template-columns: 1.35fr .78fr .78fr .72fr 1.08fr; gap: 24px; padding: 30px 0 24px; }
+.home-footer-brand { display: inline-flex; align-items: center; gap: 8px; font-size: 1.32rem; line-height: 1.02; }
+.home-footer-brand svg { width: 38px; height: 42px; flex: none; }
+.footer-identity p { margin: 7px 0 0; color: #e3ecdf; white-space: nowrap; }
+.home-footer-grid h2 { margin: 0 0 8px; font-size: .82rem; }
+.home-footer-grid p, .home-footer-grid a:not(.button):not(.home-footer-brand) { font-size: .75rem; line-height: 1.35; }
+.home-footer-grid a:not(.button):not(.home-footer-brand) { margin-bottom: 4px; }
+.footer-cta p { margin: 0 0 9px; }
+.home-footer-grid .button { min-height: 33px; padding: 6px 14px; font-size: .75rem; }
+.social-icons { display: flex; align-items: center; gap: 8px; }
+.social-icon { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; color: #f0f3e8; }
+.social-icon svg { width: 19px; height: 19px; }
+.home-footer-bottom { position: relative; z-index: 2; align-items: center; gap: 12px; padding: 10px 0 14px; font-size: .7rem; }
+.footer-legal { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 7px; }
+.footer-legal a { color: inherit; text-decoration: none; }
+.footer-legal a:hover { text-decoration: underline; }
+.home-credits { max-width: 270px; text-align: right; }
+.home-credits summary { list-style: none; }
+.home-credits summary::-webkit-details-marker { display: none; }
+.home-credits[open] p { padding: 8px 0; text-align: left; }
+@media (max-width: 1000px) {
+  .home-footer-grid { grid-template-columns: 1.25fr 1fr 1fr; gap: 24px 30px; }
+}
+@media (max-width: 600px) {
+  .home-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; padding: 30px 0 22px; }
+  .footer-identity { grid-column: 1 / -1; }
+  .home-footer-bottom { align-items: flex-start; flex-direction: column; }
+  .footer-legal { justify-content: flex-start; }
+  .home-credits { text-align: left; }
 }
